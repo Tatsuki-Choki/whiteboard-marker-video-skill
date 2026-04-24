@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whiteboard Marker Video"
+  short_description: "白背景に黒マーカーで手書きする縦動画を安定制作する"
+  default_prompt: "白背景のホワイトボードに黒マーカーで手書きしている風の縦動画を作ってください。"
